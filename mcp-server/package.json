@@ -1,14 +1,14 @@
 {
-  "name": "wacrm-mcp",
+  "name": "mcp-server",
   "version": "0.1.1",
-  "mcpName": "io.github.ArnasDon/wacrm-mcp",
+  "mcpName": "io.github.MogenPty/wacrm-mcp",
   "description": "Model Context Protocol (MCP) server for wacrm — drive your self-hosted WhatsApp CRM from Claude, Cursor, and other MCP clients.",
   "license": "MIT",
   "author": "Arnas Donauskas",
-  "homepage": "https://github.com/ArnasDon/wacrm",
+  "homepage": "https://github.com/MogenPty/wacrm",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ArnasDon/wacrm.git",
+    "url": "git+https://github.com/MogenPty/wacrm.git",
     "directory": "mcp-server"
   },
   "keywords": [
